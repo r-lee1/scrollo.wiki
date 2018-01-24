@@ -2,4 +2,9 @@ Welcome to the scrollo wiki!
 
 # Scrollo Proposal
 
-+ [MVP list]
++ [MVP list](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
