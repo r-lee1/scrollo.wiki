@@ -1,4 +1,4 @@
-```javascript
+
 {
   entities: {
     chirps: {
@@ -61,4 +61,3 @@
     }
   }
 }
-```
