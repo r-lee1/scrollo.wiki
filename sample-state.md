@@ -1,7 +1,7 @@
-
+```javascript
 {
   entities: {
-    chirps: {
+    posts: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -15,13 +15,6 @@
         body: "bluebirds also like blue potatoes",
         author_id: 25,
         likes: 45,
-        current_user_likes: true
-      },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
         current_user_likes: true
       }
     },
@@ -61,3 +54,4 @@
     }
   }
 }
+```
