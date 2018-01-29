@@ -1,4 +1,4 @@
-**# React Component Hierarchy**
+# React Component Hierarchy
 
 ## Functional Component Hierarchy
 * Root
@@ -9,9 +9,9 @@
 
 ## NavBar
 * NavBar
-    *Components:
-        *SessionButtonsContainer + SessionButtons
-        *State: session
+    * Components:
+        * SessionButtonsContainer + SessionButtons
+        * State: session
 
 ## Posts
 * PostIndexContainer + PostIndex
