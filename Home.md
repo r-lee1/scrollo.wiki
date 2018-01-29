@@ -1,4 +1,4 @@
-Welcome to the scrollo wiki!
+Welcome to the Scrollo wiki!
 
 # Scrollo Proposal
 
