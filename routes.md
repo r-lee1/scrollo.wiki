@@ -38,6 +38,7 @@ DELETE /api/likes - unlike a post
 POST /api/follows - follow a user
 
 DELETE /api/follows - unfollow a user
+
 ### Frontend Routes
 
 * /login
