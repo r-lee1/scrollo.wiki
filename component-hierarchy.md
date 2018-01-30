@@ -13,6 +13,8 @@
         * SessionButtonsContainer + SessionButtons
         * State: session
 
+## PostTypeNavBar
+
 ## Posts
 * PostIndexContainer + PostIndex
     * Route: /#/dashboard
@@ -29,7 +31,11 @@
     * Route: /#/posts/new
     * State:errors.postForm
 
+* Likes
+
 ## Session
 * SessionFormContainer + SessionForm
     * Route: /#/login and /#/signup
     * State: errors.login
+
+## Footer
