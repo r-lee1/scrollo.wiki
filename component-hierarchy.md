@@ -13,8 +13,6 @@
         * SessionButtonsContainer + SessionButtons
         * State: session
 
-## PostTypeNavBar
-
 ## Posts
 * PostIndexContainer + PostIndex
     * Route: /#/dashboard
