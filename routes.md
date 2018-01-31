@@ -29,15 +29,15 @@ DELETE /api/posts/:id - remove a post
 
 **likes**
 
-POST /api/likes - like a post
+POST /api/likes/:id - like a post
 
-DELETE /api/likes - unlike a post
+DELETE /api/likes/:id - unlike a post
 
 **follows**
 
-POST /api/follows - follow a user
+POST /api/follows/:id - follow a user
 
-DELETE /api/follows - unfollow a user
+DELETE /api/follows/:id - unfollow a user
 
 ### Frontend Routes
 
