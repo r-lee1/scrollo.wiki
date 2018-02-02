@@ -14,16 +14,17 @@
         * State: session
 
 ## Posts
-* PostIndexContainer + PostIndex
-    * Route: /#/dashboard
-    * State: posts, users
-    * Components:
-        * PostIndexItem
-            * State: posts[:id], users[:id], ui
+* DashboardContainer + Dashboard
+    * PostIndexContainer + PostIndex
+        * Route: /#/dashboard
+        * State: posts, users
+        * Components:
+            * PostIndexItem
+                * State: posts[:id], users[:id], ui
 
-* PostShowContainer + PostShow
-    * Route: /#/posts/:postId
-    * State: posts[:id], users[:id], ui
+* _PostShowContainer + PostShow_
+    * _Route: /#/posts/:postId_
+    * _State: posts[:id], users[:id], ui_
 
 * PostFormContainer + PostForm
     * Route: /#/posts/new
