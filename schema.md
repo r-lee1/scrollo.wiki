@@ -15,8 +15,9 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
 | `post_type`          | string    | not null                       |
+| `title`              | string    |                                |
+| `body`               | string    |                                |
 | `source`             | string    |                                |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
