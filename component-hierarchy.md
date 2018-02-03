@@ -22,10 +22,6 @@
             * PostIndexItem
                 * State: posts[:id], users[:id], ui
 
-* _PostShowContainer + PostShow_
-    * _Route: /#/posts/:postId_
-    * _State: posts[:id], users[:id], ui_
-
 * PostFormContainer + PostForm
     * Route: /#/posts/new
     * State:errors.postForm
