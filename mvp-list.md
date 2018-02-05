@@ -6,7 +6,7 @@
   * Post form pops up when a post type is selected
   * Post form is tailored to the post type
 ## 4. Feed (2 days)
-  * Users can view (index and show) posts
+  * Users can view (index) posts
   * Feed populates with user's own posts and posts of followed users, starting with most recently posted
 ## 5. Follows (2 days)
   * Users can follow other users
