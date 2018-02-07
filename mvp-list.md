@@ -2,7 +2,7 @@
 ## 2. New account creation, login, and guest/demo login (2 days)
 ## 3. Post form for various post types (2 days)
   * Users can create and edit posts in various post types
-  * Post types consist of Text, Photo, Quote, Link, Chat, Audio, and Video
+  * Post types consist of Text, Photo, Quote, Link, Audio, and Video
   * Post form pops up when a post type is selected
   * Post form is tailored to the post type
 ## 4. Feed (2 days)
