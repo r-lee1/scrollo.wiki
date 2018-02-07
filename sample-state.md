@@ -21,7 +21,7 @@
         current_user_likes: true
       }
     },
-    follow_users: {
+    followUsers: {
       11: {
         id: 11,
         username: "user3",
