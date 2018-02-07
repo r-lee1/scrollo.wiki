@@ -44,8 +44,7 @@ DELETE /api/follows/:id - unfollow a user
 * /login
 * /signup
 * /dashboard - post feed, homepage
-* /posts/new - create a post
-* /posts/:postId - show post
-* /posts/:postId/edit - update a post
-* /posts/:postId/likes - like/unlike a post
+* /new/:postType - create a post
+* /edit/:postType/:postId - update a post
+* /likes/:postId - like/unlike a post
 * /users/:userId/follows - follow/unfollow a user
