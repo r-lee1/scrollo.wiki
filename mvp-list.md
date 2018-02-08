@@ -8,10 +8,12 @@
 ## 4. Feed (2 days)
   * Users can view (index) posts
   * Feed populates with user's own posts and posts of followed users, starting with most recently posted
+  * Users can delete their own posts from the feed
 ## 5. Follows (2 days)
   * Users can follow other users
   * A list of recommended users for the user to follow
   * When a user chooses to follow a user, the followed user's posts will appear on the feed
+  * Users can unfollow followed users
 ## 6. Likes (2 days)
   * Users can "like" posts
   * Each post has a like button and like count
