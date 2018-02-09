@@ -15,6 +15,7 @@
   * When a user chooses to follow a user, the followed user's posts will appear on the feed
   * Users can unfollow followed users
 ## 6. Likes (2 days)
-  * Users can "like" posts
   * Each post has a like button and like count
+  * Users can "like" posts
+  * Users can "unlike" liked posts
 ## 7. A production README (0.5 days)
